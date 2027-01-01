@@ -1,6 +1,6 @@
 # Security maintenance
 
-Use Node.js **24.22.1 or a later patched 24.x release**. The October 21, 2026 Node.js release fixes the Brotli decoder, TLS certificate validation, DNS and other issues described in the [official advisory](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases). `.nvmrc` and `proyecto/package.json` record the supported baseline.
+Use Node.js **24.24.0 or a later patched 24.x release**. The [December 9, 2026 Node.js 24.24.0 release](https://github.com/nodejs/node/releases/tag/v24.24.0) includes the current security fixes. The October 21, 2026 Node.js release fixed the Brotli decoder, TLS certificate validation, DNS and other issues described in the [official advisory](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases). `.nvmrc` and `proyecto/package.json` record the supported baseline.
 
 ## Validation
 
